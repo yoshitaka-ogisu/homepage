@@ -93,8 +93,13 @@ banner_style: style2
 				<td><a href="{{ site.baseurl }}/assets/html/teaching/advanced_macroeconomicsII/handout11.html" class="button icon fa-file-o">file</a></td>
 			</tr>
 			<tr>
+				<td>第12回資料</td>
+				<td>2026/12/14</td>
+				<td><a href="{{ site.baseurl }}/assets/html/teaching/advanced_macroeconomicsII/handout12.html" class="button icon fa-file-o">file</a></td>
+			</tr>
+			<tr>
 				<td>練習問題</td>
-				<td>2026/12/7</td>
+				<td>2026/12/14</td>
 				<td><a href="{{ site.baseurl }}/assets/html/teaching/advanced_macroeconomicsII/excercise.html" class="button icon fa-file-o">file</a></td>
 			</tr>
 		</tbody>
